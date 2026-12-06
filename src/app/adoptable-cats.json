@@ -1,23 +1,23 @@
 {
   "source": "24Petconnect",
   "sourceUrl": "https://24petconnect.com/lodnadopt?at=CAT",
-  "scrapedAt": "2026-11-21T19:42:44.339Z",
-  "total": 30,
+  "scrapedAt": "2026-12-06T17:10:23.878Z",
+  "total": 24,
   "cats": [
     {
-      "id": "A324877",
-      "name": "Saltena",
-      "listingDescription": "Hi I'm Saltena (A324877).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/719305050",
-      "imageAlt": "Image_A324877",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324877",
-      "matchable": true,
-      "applicationPending": false,
+      "id": "A325250",
+      "name": "Tippy",
+      "listingDescription": "Hi I'm Tippy (A325250).",
+      "listingStatus": "Application Pending",
+      "imageUrl": "https://24petconnect.com/image/721716483",
+      "imageAlt": "Image_A325250",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A325250",
+      "matchable": false,
+      "applicationPending": true,
       "images": [
         {
-          "url": "https://24petconnect.com/image/719305050",
-          "alt": "Photo of Saltena"
+          "url": "https://24petconnect.com/image/721716483",
+          "alt": "Photo of Tippy"
         }
       ],
       "links": [
@@ -34,11 +34,11 @@
       ],
       "details": {
         "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Saltena. I am a male, orange tabby and white Domestic Mediumhair.",
-        "age": "The shelter staff think I am about 15 weeks old.",
-        "weight": "I weigh approximately 5.00 lbs.",
-        "moreInfo": "Meet the adorable trio: Saltena, Chuno, & Chicharron! These three are a sweet little treat, each with their own personality. Saltena is a bit on the shy side and may need a little extra time to warm up, while Chuno and Chicharron are ready to sprinkle some extra sweetness into your day. There are no bad options here! Interested in meeting one of the trio? Stop on by between 11am & 5:30pm today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
+        "description": "My name is Tippy. I am a female, brown tabby Domestic Shorthair.",
+        "age": "The shelter staff think I am about 10 weeks old.",
+        "weight": "I weigh approximately 1.92 lbs.",
+        "moreInfo": "Meet Tippy, Snuggles, Wonky, and Nibbles, four kittens who sound like the cast of the world’s most chaotic cartoon! With Tippy’s little antics, Snuggles’ cuddly charm, Wonky’s questionable coordination, and Nibbles’ snack-time enthusiasm, this quartet has all the ingredients for nonstop entertainment. They’re a whole lot of personality packed into four tiny, furry packages, and they’re ready to find a home where the fun never ends. If Tippy, Snuggles, Wonky, and Nibbles sound like the perfect pets for you, stop by and meet them today between 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
         "phoneNumber": "(703) 777-0406",
@@ -47,19 +47,19 @@
       }
     },
     {
-      "id": "A324878",
-      "name": "Chicharron",
-      "listingDescription": "Hi I'm Chicharron (A324878).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/719305052",
-      "imageAlt": "Image_A324878",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324878",
-      "matchable": true,
-      "applicationPending": false,
+      "id": "A325251",
+      "name": "Snuggles",
+      "listingDescription": "Hi I'm Snuggles (A325251).",
+      "listingStatus": "Application Pending",
+      "imageUrl": "https://24petconnect.com/image/721574103",
+      "imageAlt": "Image_A325251",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A325251",
+      "matchable": false,
+      "applicationPending": true,
       "images": [
         {
-          "url": "https://24petconnect.com/image/719305052",
-          "alt": "Photo of Chicharron"
+          "url": "https://24petconnect.com/image/721574103",
+          "alt": "Photo of Snuggles"
         }
       ],
       "links": [
@@ -76,11 +76,11 @@
       ],
       "details": {
         "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Chicharron. I am a female, orange tabby and white Domestic Mediumhair.",
-        "age": "The shelter staff think I am about 15 weeks old.",
-        "weight": "I weigh approximately 3.72 lbs.",
-        "moreInfo": "Meet the adorable trio: Saltena, Chuno, & Chicharron! These three are a sweet little treat, each with their own personality. Saltena is a bit on the shy side and may need a little extra time to warm up, while Chuno and Chicharron are ready to sprinkle some extra sweetness into your day. There are no bad options here! Interested in meeting one of the trio? Stop on by between 11am & 5:30pm today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
+        "description": "My name is Snuggles. I am a female, brown tabby Domestic Shorthair.",
+        "age": "The shelter staff think I am about 10 weeks old.",
+        "weight": "I weigh approximately 2.22 lbs.",
+        "moreInfo": "Meet Tippy, Snuggles, Wonky, and Nibbles, four kittens who sound like the cast of the world’s most chaotic cartoon! With Tippy’s little antics, Snuggles’ cuddly charm, Wonky’s questionable coordination, and Nibbles’ snack-time enthusiasm, this quartet has all the ingredients for nonstop entertainment. They’re a whole lot of personality packed into four tiny, furry packages, and they’re ready to find a home where the fun never ends. If Tippy, Snuggles, Wonky, and Nibbles sound like the perfect pets for you, stop by and meet them today between 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
         "phoneNumber": "(703) 777-0406",
@@ -89,19 +89,19 @@
       }
     },
     {
-      "id": "A324879",
-      "name": "Chuno",
-      "listingDescription": "Hi I'm Chuno (A324879).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/719305051",
-      "imageAlt": "Image_A324879",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324879",
-      "matchable": true,
-      "applicationPending": false,
+      "id": "A325253",
+      "name": "Nibbles",
+      "listingDescription": "Hi I'm Nibbles (A325253).",
+      "listingStatus": "Application Pending",
+      "imageUrl": "https://24petconnect.com/image/721574366",
+      "imageAlt": "Image_A325253",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A325253",
+      "matchable": false,
+      "applicationPending": true,
       "images": [
         {
-          "url": "https://24petconnect.com/image/719305051",
-          "alt": "Photo of Chuno"
+          "url": "https://24petconnect.com/image/721574366",
+          "alt": "Photo of Nibbles"
         }
       ],
       "links": [
@@ -118,11 +118,11 @@
       ],
       "details": {
         "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Chuno. I am a female, orange tabby and white Domestic Mediumhair.",
-        "age": "The shelter staff think I am about 15 weeks old.",
-        "weight": "I weigh approximately 3.74 lbs.",
-        "moreInfo": "Meet the adorable trio: Saltena, Chuno, & Chicharron! These three are a sweet little treat, each with their own personality. Saltena is a bit on the shy side and may need a little extra time to warm up, while Chuno and Chicharron are ready to sprinkle some extra sweetness into your day. There are no bad options here! Interested in meeting one of the trio? Stop on by between 11am & 5:30pm today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
+        "description": "My name is Nibbles. I am a female, orange tabby Domestic Shorthair.",
+        "age": "The shelter staff think I am about 10 weeks old.",
+        "weight": "I weigh approximately 2.92 lbs.",
+        "moreInfo": "Meet Tippy, Snuggles, Wonky, and Nibbles, four kittens who sound like the cast of the world’s most chaotic cartoon! With Tippy’s little antics, Snuggles’ cuddly charm, Wonky’s questionable coordination, and Nibbles’ snack-time enthusiasm, this quartet has all the ingredients for nonstop entertainment. They’re a whole lot of personality packed into four tiny, furry packages, and they’re ready to find a home where the fun never ends. If Tippy, Snuggles, Wonky, and Nibbles sound like the perfect pets for you, stop by and meet them today between 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
         "phoneNumber": "(703) 777-0406",
@@ -131,19 +131,19 @@
       }
     },
     {
-      "id": "A324524",
-      "name": "Big Red",
-      "listingDescription": "Hi I'm Big Red (A324524).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718959779",
-      "imageAlt": "Image_A324524",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324524",
-      "matchable": true,
-      "applicationPending": false,
+      "id": "A325113",
+      "name": "Poppy",
+      "listingDescription": "Hi I'm Poppy (A325113).",
+      "listingStatus": "Application Pending",
+      "imageUrl": "https://24petconnect.com/image/721493276",
+      "imageAlt": "Image_A325113",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A325113",
+      "matchable": false,
+      "applicationPending": true,
       "images": [
         {
-          "url": "https://24petconnect.com/image/718959779",
-          "alt": "Photo of Big Red"
+          "url": "https://24petconnect.com/image/721493276",
+          "alt": "Photo of Poppy"
         }
       ],
       "links": [
@@ -160,10 +160,266 @@
       ],
       "details": {
         "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Big Red. I am a neutered male, red tabby Domestic Shorthair.",
-        "age": "The shelter staff think I am about 2 years old.",
-        "weight": "I weigh approximately 12.05 lbs.",
-        "moreInfo": "This large and in charge orange boy is ready to meet you!! Youre bound to fall in love with this handsome and friendly guy, with his charming looks and biscuit making skills he could be your new best friend! Big Red loves treats and snuggles and is honestly just an oversized kitten. Stop by and meet him anytime between 11-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "description": "My name is Poppy. I am a spayed female, brown tabby and white Domestic Shorthair.",
+        "age": "The shelter staff think I am about 7 months old.",
+        "weight": "I weigh approximately 5.46 lbs.",
+        "moreInfo": "Meet Poppy! This lovely young kitten is ready to bring joy to any family! Poppy enjoys exploring, playtime, and long naps after snacking on her favorite food and treats. If you are interested in Poppy come and visit her today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
+        "location": "Loudoun County Animal Services",
+        "website": "www.loudoun.gov/animals",
+        "phoneNumber": "(703) 777-0406",
+        "address": "42225 Adoption Drive Leesburg, VA 20175",
+        "extraInformation": "Email Address: animals@loudoun.gov"
+      }
+    },
+    {
+      "id": "A324462",
+      "name": "Bickley",
+      "listingDescription": "Hi I'm Bickley (A324462).",
+      "listingStatus": "",
+      "imageUrl": "https://24petconnect.com/image/721931105",
+      "imageAlt": "Image_A324462",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324462",
+      "matchable": true,
+      "applicationPending": false,
+      "images": [
+        {
+          "url": "https://24petconnect.com/image/721931105",
+          "alt": "Photo of Bickley"
+        }
+      ],
+      "links": [
+        {
+          "label": "Website",
+          "text": "www.loudoun.gov/animals",
+          "url": "https://www.loudoun.gov/animals"
+        },
+        {
+          "label": "Extra Information",
+          "text": "animals@loudoun.gov",
+          "url": "mailto:animals@loudoun.gov"
+        }
+      ],
+      "details": {
+        "locatedAt": "Loudoun County Animal Services",
+        "description": "My name is Bickley. I am a neutered male, brown tabby and white Domestic Shorthair.",
+        "age": "The shelter staff think I am about 11 weeks old.",
+        "weight": "I weigh approximately 1.80 lbs.",
+        "moreInfo": "Introducing Mickey, Vicky, and Bickley! These adorable tiny tots are ready to leap into your heart and home! Full of kitten energy and adorable snuggles you are bound to fall in love! Stop by and meet them anytime between 11-6pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
+        "location": "Loudoun County Animal Services",
+        "website": "www.loudoun.gov/animals",
+        "phoneNumber": "(703) 777-0406",
+        "address": "42225 Adoption Drive Leesburg, VA 20175",
+        "extraInformation": "Email Address: animals@loudoun.gov"
+      }
+    },
+    {
+      "id": "A324463",
+      "name": "Mickey",
+      "listingDescription": "Hi I'm Mickey (A324463).",
+      "listingStatus": "",
+      "imageUrl": "https://24petconnect.com/image/721930054",
+      "imageAlt": "Image_A324463",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324463",
+      "matchable": true,
+      "applicationPending": false,
+      "images": [
+        {
+          "url": "https://24petconnect.com/image/721930054",
+          "alt": "Photo of Mickey"
+        }
+      ],
+      "links": [
+        {
+          "label": "Website",
+          "text": "www.loudoun.gov/animals",
+          "url": "https://www.loudoun.gov/animals"
+        },
+        {
+          "label": "Extra Information",
+          "text": "animals@loudoun.gov",
+          "url": "mailto:animals@loudoun.gov"
+        }
+      ],
+      "details": {
+        "locatedAt": "Loudoun County Animal Services",
+        "description": "My name is Mickey. I am a neutered male, brown tabby Domestic Shorthair.",
+        "age": "The shelter staff think I am about 12 weeks old.",
+        "weight": "I weigh approximately 2.18 lbs.",
+        "moreInfo": "Introducing Mickey, Vicky, and Bickley! These adorable tiny tots are ready to leap into your heart and home! Full of kitten energy and adorable snuggles you are bound to fall in love! Stop by and meet them anytime between 11-6pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
+        "location": "Loudoun County Animal Services",
+        "website": "www.loudoun.gov/animals",
+        "phoneNumber": "(703) 777-0406",
+        "address": "42225 Adoption Drive Leesburg, VA 20175",
+        "extraInformation": "Email Address: animals@loudoun.gov"
+      }
+    },
+    {
+      "id": "A325157",
+      "name": "Pennywise",
+      "listingDescription": "Hi I'm Pennywise (A325157).",
+      "listingStatus": "Application Pending",
+      "imageUrl": "https://24petconnect.com/image/720808691",
+      "imageAlt": "Image_A325157",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A325157",
+      "matchable": false,
+      "applicationPending": true,
+      "images": [
+        {
+          "url": "https://24petconnect.com/image/720808691",
+          "alt": "Photo of Pennywise"
+        }
+      ],
+      "links": [
+        {
+          "label": "Website",
+          "text": "www.loudoun.gov/animals",
+          "url": "https://www.loudoun.gov/animals"
+        },
+        {
+          "label": "Extra Information",
+          "text": "animals@loudoun.gov",
+          "url": "mailto:animals@loudoun.gov"
+        }
+      ],
+      "details": {
+        "locatedAt": "Loudoun County Animal Services",
+        "description": "My name is Pennywise. I am a male, gray and white Domestic Shorthair.",
+        "age": "The shelter staff think I am about 1 year and 7 months old.",
+        "weight": "I weigh approximately 6.50 lbs.",
+        "moreInfo": "Meet Pennywise! This handsome young guy may start off a little shy, but once he warms up he is full of personality, energy, and affection! He's always ready to bring a little excitement to your day, but he's also got plenty of love to share. He's a higher energy boy who loves to keep things interesting. Give him a little time to settle in, and you'll have a fun loving companion ready to steal your heart! Stop on by between 11am & 5:30pm today to meet him! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
+        "location": "Loudoun County Animal Services",
+        "website": "www.loudoun.gov/animals",
+        "phoneNumber": "(703) 777-0406",
+        "address": "42225 Adoption Drive Leesburg, VA 20175",
+        "extraInformation": "Email Address: animals@loudoun.gov"
+      }
+    },
+    {
+      "id": "A314264",
+      "name": "Iced Macchiato",
+      "listingDescription": "Hi I'm Iced Macchiato (A314264).",
+      "listingStatus": "",
+      "imageUrl": "https://24petconnect.com/image/719507549",
+      "imageAlt": "Image_A314264",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A314264",
+      "matchable": true,
+      "applicationPending": false,
+      "images": [
+        {
+          "url": "https://24petconnect.com/image/719507549",
+          "alt": "Photo of Iced Macchiato"
+        },
+        {
+          "url": "https://24petconnect.com/image/719507548",
+          "alt": "Photo of Iced Macchiato"
+        }
+      ],
+      "links": [
+        {
+          "label": "Website",
+          "text": "www.loudoun.gov/animals",
+          "url": "https://www.loudoun.gov/animals"
+        },
+        {
+          "label": "Extra Information",
+          "text": "animals@loudoun.gov",
+          "url": "mailto:animals@loudoun.gov"
+        }
+      ],
+      "details": {
+        "locatedAt": "Loudoun County Animal Services",
+        "description": "My name is Iced Macchiato. I am a spayed female, gray and white Domestic Shorthair.",
+        "age": "The shelter staff think I am about 6 years old.",
+        "weight": "I weigh approximately 10.80 lbs.",
+        "moreInfo": "Meet Iced Macchiato, Just like the drink she’s named after, Iced Macchiato is cool, gentle, and a little bit sweet. She can be shy at first, but give her time and she’ll warm up into a loving, soft-purring companion. Iced Macchiato thrives in a calm home where she can relax, observe, and slowly show her affectionate side. If you’re looking for a quiet kitty with a sweet surprise inside, she might be your perfect blend. Think Iced Macchiato might be the one for you? Stop on by the shelteer between 11am & 5:30pm today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
+        "location": "Loudoun County Animal Services",
+        "website": "www.loudoun.gov/animals",
+        "phoneNumber": "(703) 777-0406",
+        "address": "42225 Adoption Drive Leesburg, VA 20175",
+        "extraInformation": "Email Address: animals@loudoun.gov"
+      }
+    },
+    {
+      "id": "A301961",
+      "name": "Rutabaga",
+      "listingDescription": "Hi I'm Rutabaga (A301961).",
+      "listingStatus": "",
+      "imageUrl": "https://24petconnect.com/image/721322231",
+      "imageAlt": "Image_A301961",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A301961",
+      "matchable": true,
+      "applicationPending": false,
+      "images": [
+        {
+          "url": "https://24petconnect.com/image/721322231",
+          "alt": "Photo of Rutabaga"
+        }
+      ],
+      "links": [
+        {
+          "label": "Website",
+          "text": "www.loudoun.gov/animals",
+          "url": "https://www.loudoun.gov/animals"
+        },
+        {
+          "label": "Extra Information",
+          "text": "animals@loudoun.gov",
+          "url": "mailto:animals@loudoun.gov"
+        }
+      ],
+      "details": {
+        "locatedAt": "Loudoun County Animal Services",
+        "description": "My name is Rutabaga. I am a spayed female, brown tabby Domestic Shorthair.",
+        "age": "The shelter staff think I am about 3 years old.",
+        "weight": "I weigh approximately 9.40 lbs.",
+        "moreInfo": "Meet Rutabaga! This sweet girl may take a little time to warm up and show you her personality, but good things are worth waiting for! Once she feels comfortable and lets her guard down, she transforms into a total love bug who can't get enough affection! Give her a little patience, and she'll reward you with lots of love! Interested in meeting Rutabaga? Stop on by and meet this love today between 11am & 5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "dataUpdated": "This information was refreshed 2 minutes ago.",
+        "location": "Loudoun County Animal Services",
+        "website": "www.loudoun.gov/animals",
+        "phoneNumber": "(703) 777-0406",
+        "address": "42225 Adoption Drive Leesburg, VA 20175",
+        "extraInformation": "Email Address: animals@loudoun.gov"
+      }
+    },
+    {
+      "id": "A325078",
+      "name": "Rocky",
+      "listingDescription": "Hi I'm Rocky (A325078).",
+      "listingStatus": "",
+      "imageUrl": "https://24petconnect.com/image/720981351",
+      "imageAlt": "Image_A325078",
+      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A325078",
+      "matchable": true,
+      "applicationPending": false,
+      "images": [
+        {
+          "url": "https://24petconnect.com/image/720981351",
+          "alt": "Photo of Rocky"
+        }
+      ],
+      "links": [
+        {
+          "label": "Website",
+          "text": "www.loudoun.gov/animals",
+          "url": "https://www.loudoun.gov/animals"
+        },
+        {
+          "label": "Extra Information",
+          "text": "animals@loudoun.gov",
+          "url": "mailto:animals@loudoun.gov"
+        }
+      ],
+      "details": {
+        "locatedAt": "Loudoun County Animal Services",
+        "description": "My name is Rocky. I am a neutered male, brown tabby Domestic Shorthair.",
+        "age": "The shelter staff think I am about 6 years old.",
+        "weight": "I weigh approximately 10.18 lbs.",
+        "moreInfo": "Meet Rocky! This handsome gentleman is looking for a home with a little bit of patience and lots of love. Rocky's favorite things include super cozy beds and pets when he's ready. Rocky can be a bit shy in new and busy situations, so he'll need some awesome humans who are willing to give him time (and lots of yummy snacks) to let his lovely personality shine! Sound like the guy for you? Stop by today and meet him from 11:00am - 5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -177,14 +433,22 @@
       "name": "Meme",
       "listingDescription": "Hi I'm Meme (A290109).",
       "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/719124757",
+      "imageUrl": "https://24petconnect.com/image/721903222",
       "imageAlt": "Image_A290109",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A290109",
       "matchable": true,
       "applicationPending": false,
       "images": [
         {
-          "url": "https://24petconnect.com/image/719124757",
+          "url": "https://24petconnect.com/image/721903222",
+          "alt": "Photo of Meme"
+        },
+        {
+          "url": "https://24petconnect.com/image/719685132",
+          "alt": "Photo of Meme"
+        },
+        {
+          "url": "https://24petconnect.com/image/719685133",
           "alt": "Photo of Meme"
         }
       ],
@@ -204,134 +468,8 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Meme. I am a neutered male, gray tabby and white Domestic Shorthair.",
         "age": "The shelter staff think I am about 3 years old.",
-        "weight": "I weigh approximately 18.40 lbs.",
+        "weight": "I weigh approximately 18.00 lbs.",
         "moreInfo": "Hoping to add some laughter to your life? Meme is looking for his furever home! Meme is a sweet young cat, and with his joyful disposition and silly moustache markings, he is sure to bring love and laughter to your household! Meme loves to rub up on the legs of his favorite people, purring all the while. He's also a skilled toy hunter, bringing down stuffed mice and jingly balls with ease! Interested in adopting Meme? Come visit him today from 11 am - 5:30 pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A324959",
-      "name": "Kayali",
-      "listingDescription": "Hi I'm Kayali (A324959).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/719121836",
-      "imageAlt": "Image_A324959",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324959",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/719121836",
-          "alt": "Photo of Kayali"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Kayali. I am a female, gray tabby Domestic Shorthair.",
-        "age": "The shelter staff think I am about 4 years old.",
-        "weight": "I weigh approximately 6.54 lbs.",
-        "moreInfo": "Meet Kayali! This sweet girl has a heart full of love and is always happy to have a little company! She enjoys soaking up attention and making new friends and warming laps! If you're looking for a friendly face to brighten your day, Kayali might just be your girl! Stop on by and meet her between 11am & 5:30pm today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A324552",
-      "name": "Hamlet",
-      "listingDescription": "Hi I'm Hamlet (A324552).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/719281084",
-      "imageAlt": "Image_A324552",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324552",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/719281084",
-          "alt": "Photo of Hamlet"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Hamlet. I am a neutered male, black and white Domestic Shorthair.",
-        "age": "The shelter staff think I am about 1 year old.",
-        "weight": "I weigh approximately 10.30 lbs.",
-        "moreInfo": "Meet Hamlet! Hamlet is a handsome boy who is ready to take center stage and steal your heart! This charming boy has plenty of personality and would love to find a forever home where he can be his wonderful self. Whether he’s exploring his surroundings, enjoying some attention from his people, or simply lounging around and watching the world go by, Hamlet is sure to make a wonderful companion. Interested in adopting Hamlet? Come see him today 11-5:30! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A324898",
-      "name": "Angry Bird",
-      "listingDescription": "Hi I'm Angry Bird (A324898).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718520994",
-      "imageAlt": "Image_A324898",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324898",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/718520994",
-          "alt": "Photo of Angry Bird"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Angry Bird. I am a male, black and white Domestic Shorthair.",
-        "age": "The shelter staff think I am about 2 years old.",
-        "weight": "I weigh approximately 9.13 lbs.",
-        "moreInfo": "Meet Angry Bird, ready to launch himself straight into your heart! He’s got a name inspired by the legendary bird-flinging phenomenon, and now he’s on a mission to find his very own forever home. No slingshots or suspicious green pigs required, just a loving human, a cozy place to land, and plenty of attention. He’s ready to trade knocking down towers for building a life with you! If Angry Bird sounds like the perfect pet for you, stop by and meet him today between 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -345,14 +483,26 @@
       "name": "Flappy Bird",
       "listingDescription": "Hi I'm Flappy Bird (A324899).",
       "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718521658",
+      "imageUrl": "https://24petconnect.com/image/721903726",
       "imageAlt": "Image_A324899",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324899",
       "matchable": true,
       "applicationPending": false,
       "images": [
         {
-          "url": "https://24petconnect.com/image/718521658",
+          "url": "https://24petconnect.com/image/721903726",
+          "alt": "Photo of Flappy Bird"
+        },
+        {
+          "url": "https://24petconnect.com/image/721903725",
+          "alt": "Photo of Flappy Bird"
+        },
+        {
+          "url": "https://24petconnect.com/image/719686414",
+          "alt": "Photo of Flappy Bird"
+        },
+        {
+          "url": "https://24petconnect.com/image/719686415",
           "alt": "Photo of Flappy Bird"
         }
       ],
@@ -370,94 +520,10 @@
       ],
       "details": {
         "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Flappy Bird. I am a male, black and white Domestic Shorthair.",
-        "age": "The shelter staff think I am about 2 years old.",
-        "weight": "I weigh approximately 9.66 lbs.",
+        "description": "My name is Flappy Bird. I am a neutered male, black and white Domestic Shorthair.",
+        "age": "The shelter staff think I am about 2 years and 1 month old.",
+        "weight": "I weigh approximately 9.60 lbs.",
         "moreInfo": "Meet Flappy Bird, a little guy who’s ready to flap his way straight into your heart! He’s on a mission to navigate his way through life, and his next big obstacle is finding a forever home. Forget dodging pipes and chasing high scores, this big boy’s biggest achievement would be finding someone to love him forever. He’s ready to spread his wings and start his next adventure with you! If Flappy Bird sounds like the perfect kitty for you, stop by and meet him today between 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A322975",
-      "name": "Apollo",
-      "listingDescription": "Hi I'm Apollo (A322975).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718169716",
-      "imageAlt": "Image_A322975",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A322975",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/718169716",
-          "alt": "Photo of Apollo"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Apollo. I am a neutered male, black and white Domestic Shorthair.",
-        "age": "The shelter staff think I am about 9 years old.",
-        "weight": "I weigh approximately 12.43 lbs.",
-        "moreInfo": "Meet Apollo, a handsome little guy who’s descended from Mount Olympus and ready to bless someone with his presence! This charming guy is looking for a devoted human to worship him appropriately, provide excellent accommodations, and keep the treats coming. He’s got the name of a Greek god and the potential to become the ruler of your entire household. Who needs Zeus when you could have Apollo? If Apollo sounds like the perfect pet for you, stop by and meet him today between 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A322976",
-      "name": "Artemis",
-      "listingDescription": "Hi I'm Artemis (A322976).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718176705",
-      "imageAlt": "Image_A322976",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A322976",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/718176705",
-          "alt": "Photo of Artemis"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Artemis. I am a spayed female, black and white Domestic Shorthair.",
-        "age": "The shelter staff think I am about 9 years old.",
-        "weight": "I weigh approximately 15.90 lbs.",
-        "moreInfo": "Meet Artemis! A goddess of good vibes and a master of keeping her cool, Arthemis is truly in a league of her own. Much like her namesake, she's independent, graceful, and perfectly content doing her own thing. Thing she may be the cat for you? Come by the shelter to meet her from 11-5:30! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -471,12 +537,16 @@
       "name": "Pine",
       "listingDescription": "Hi I'm Pine (A324850).",
       "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718333973",
+      "imageUrl": "https://24petconnect.com/image/720268261",
       "imageAlt": "Image_A324850",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324850",
       "matchable": true,
       "applicationPending": false,
       "images": [
+        {
+          "url": "https://24petconnect.com/image/720268261",
+          "alt": "Photo of Pine"
+        },
         {
           "url": "https://24petconnect.com/image/718333973",
           "alt": "Photo of Pine"
@@ -498,50 +568,8 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Pine. I am a spayed female, gray tabby Domestic Shorthair.",
         "age": "The shelter staff think I am about 3 years old.",
-        "weight": "I weigh approximately 4.10 lbs.",
+        "weight": "I weigh approximately 5.50 lbs.",
         "moreInfo": "Pine may take a moment to decide you're worth getting to know, but once you pass inspection, you'll discover a whole lot sweetness underneath! This little lady has a softer side that makes the wait well worth it. Give Pine the time, and you might just find yourself with a new best friend. Interested in meeting her? Stop on by between 11am & 5:30pm today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A324851",
-      "name": "Oak",
-      "listingDescription": "Hi I'm Oak (A324851).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718316242",
-      "imageAlt": "Image_A324851",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324851",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/718316242",
-          "alt": "Photo of Oak"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Oak. I am a neutered male, gray Domestic Longhair.",
-        "age": "The shelter staff think I am about 5 years old.",
-        "weight": "I weigh approximately 6.40 lbs.",
-        "moreInfo": "Meet Oak! This handsome gentleman is the picture of calm and grace. With his regal presence and gentle nature, Oak is happiest taking life at his own pace and soaking up the quiet moments. If you're looking for a sweet, laid-back companion with a touch of royalty, Oak might just be your perfect match, stop by and fall in love! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -582,50 +610,8 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Fern. I am a spayed female, gray tabby Domestic Shorthair.",
         "age": "The shelter staff think I am about 3 years old.",
-        "weight": "I weigh approximately 5.80 lbs.",
+        "weight": "I weigh approximately 6.00 lbs.",
         "moreInfo": "Meet Fern! This adorable sweetheart is a certified snuggle bug! Fern loves cozy cuddles and being close to her favorite people. If you're looking for a furry friend to fill your days with love and your lap with purrs, Fern is your girl! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A324854",
-      "name": "Dogwood",
-      "listingDescription": "Hi I'm Dogwood (A324854).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718327815",
-      "imageAlt": "Image_A324854",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324854",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/718327815",
-          "alt": "Photo of Dogwood"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Dogwood. I am a female, dilute Domestic Shorthair.",
-        "age": "The shelter staff think I am about 6 years old.",
-        "weight": "I weigh approximately 5.60 lbs.",
-        "moreInfo": "Meet Dogwood! This sweet soul is ready to blossom in a forever home of their own. With a gentle charm and a heart full of love, Dogwood is sure to make a wonderful companion. Could your home be the place where Dogwood puts down roots? Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -639,14 +625,14 @@
       "name": "Cedar",
       "listingDescription": "Hi I'm Cedar (A324855).",
       "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718327814",
+      "imageUrl": "https://24petconnect.com/image/721302961",
       "imageAlt": "Image_A324855",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324855",
       "matchable": true,
       "applicationPending": false,
       "images": [
         {
-          "url": "https://24petconnect.com/image/718327814",
+          "url": "https://24petconnect.com/image/721302961",
           "alt": "Photo of Cedar"
         }
       ],
@@ -664,52 +650,10 @@
       ],
       "details": {
         "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Cedar. I am a female, gray tabby Domestic Shorthair.",
-        "age": "The shelter staff think I am about 2 years old.",
-        "weight": "I weigh approximately 5.10 lbs.",
+        "description": "My name is Cedar. I am a spayed female, gray tabby Domestic Shorthair.",
+        "age": "The shelter staff think I am about 2 years and 1 month old.",
+        "weight": "I weigh approximately 6.40 lbs.",
         "moreInfo": "Meet Cedar! This lovely girl is as sweet as she is charming. With a gentle spirit and a special sparkle all her own, Cedar is ready to branch out into a new adventure with a family to call her own. Could you be the one to help her put down roots? Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A324856",
-      "name": "Elm",
-      "listingDescription": "Hi I'm Elm (A324856).",
-      "listingStatus": "Application Pending",
-      "imageUrl": "https://24petconnect.com/image/719280822",
-      "imageAlt": "Image_A324856",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324856",
-      "matchable": false,
-      "applicationPending": true,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/719280822",
-          "alt": "Photo of Elm"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Elm. I am a male, gray tabby Domestic Shorthair.",
-        "age": "The shelter staff think I am about 3 years old.",
-        "weight": "I weigh approximately 8.40 lbs.",
-        "moreInfo": "Meet Elm, a little sweetheart who’s ready to put down roots in your heart! This adorable kitty is branching out in search of a forever home where he can grow, blossom, and spend his days living his very best cat life. He’s got a whole forest’s worth of love to give and is just waiting for someone to make him feel right at home. If Elm sounds like the perfect pet for you, stop by and meet him today between 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -722,15 +666,15 @@
       "id": "A324866",
       "name": "Slinky",
       "listingDescription": "Hi I'm Slinky (A324866).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718549854",
+      "listingStatus": "I'm a barn cat!",
+      "imageUrl": "https://24petconnect.com/image/720040269",
       "imageAlt": "Image_A324866",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324866",
       "matchable": true,
       "applicationPending": false,
       "images": [
         {
-          "url": "https://24petconnect.com/image/718549854",
+          "url": "https://24petconnect.com/image/720040269",
           "alt": "Photo of Slinky"
         }
       ],
@@ -748,52 +692,10 @@
       ],
       "details": {
         "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Slinky. I am a female, tortie Domestic Shorthair.",
-        "age": "The shelter staff think I am about 1 year old.",
+        "description": "My name is Slinky. I am a spayed female, tortie Domestic Shorthair.",
+        "age": "The shelter staff think I am about 1 year and 1 month old.",
         "weight": "I weigh approximately 5.20 lbs.",
-        "moreInfo": "Looking for a throw back friend? Meet Slinky! Slinky, like her namesake, moves from side to side with ease. She is still figuring out cat life but after some time could be as fluid as a slinky toy! Slinky needs a patient home that is willing to take things slow and go with the flow. Intrested in meeting slinky? Come by and meet her between 11:00am-5:30pm daily! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A320923",
-      "name": "Tacour",
-      "listingDescription": "Hi I'm Tacour (A320923).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718526689",
-      "imageAlt": "Image_A320923",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A320923",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/718526689",
-          "alt": "Photo of Tacour"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Tacour. I am a neutered male, black Domestic Shorthair.",
-        "age": "The shelter staff think I am about 2 years and 3 months old.",
-        "weight": "I weigh approximately 9.86 lbs.",
-        "moreInfo": "Meet Tacour! Tacour may be a little shy at first, but once he settles in, his sweet and chatty personality shines! He loves making friends and isn't afraid to share his thoughts with a few happy meows. With a little patience and love, Tacour will make a wonderful and affectionate companion! If youre interested in meeting him stop by anytime between 11-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
+        "moreInfo": "Looking for a throw back barn cat? Meet Slinky! Slinky, like her namesake, moves from side to side with ease. Slinky is used to the outside life and could help keep your barn or warehouse free of unwanted guests. Come by and meet her between 11:00am-5:30pm daily! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -807,14 +709,22 @@
       "name": "Andy",
       "listingDescription": "Hi I'm Andy (A322827).",
       "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/717630819",
+      "imageUrl": "https://24petconnect.com/image/719685572",
       "imageAlt": "Image_A322827",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A322827",
       "matchable": true,
       "applicationPending": false,
       "images": [
         {
-          "url": "https://24petconnect.com/image/717630819",
+          "url": "https://24petconnect.com/image/719685572",
+          "alt": "Photo of Andy"
+        },
+        {
+          "url": "https://24petconnect.com/image/719685571",
+          "alt": "Photo of Andy"
+        },
+        {
+          "url": "https://24petconnect.com/image/719685570",
           "alt": "Photo of Andy"
         }
       ],
@@ -834,7 +744,7 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Andy. I am a neutered male, brown tabby Domestic Shorthair.",
         "age": "The shelter staff think I am about 8 years old.",
-        "weight": "I weigh approximately 16.20 lbs.",
+        "weight": "I weigh approximately 15.60 lbs.",
         "moreInfo": "Meet Andy! Andy is a sweet kitty on a weight loss journey, working hard toward a healthier, happier life. He’s looking for a loving and fun home where he can continue making progress, receive plenty of encouragement, and enjoy all the cuddles and affection he deserves. Andy may be on a journey, but he has a whole lot of love to give along the way! Stop by and fall in love anytime between 11-5:30pm Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
@@ -891,90 +801,6 @@
       }
     },
     {
-      "id": "A324415",
-      "name": "Ferus",
-      "listingDescription": "Hi I'm Ferus (A324415).",
-      "listingStatus": "I'm a barn cat!",
-      "imageUrl": "https://24petconnect.com/image/718294392",
-      "imageAlt": "Image_A324415",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324415",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/718294392",
-          "alt": "Photo of Ferus"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Ferus. I am a spayed female, brown tabby Domestic Shorthair.",
-        "age": "The shelter staff think I am about 8 months old.",
-        "weight": "I weigh approximately 4.00 lbs.",
-        "moreInfo": "Looking for a fierce feline to gaurd you from unwanted pests? Look no futher than Ferus! Ferus is a full on mouse hunter and property patrol! This guy will get to work right on time and will be swifty and fast about it! Intrested in adopting Ferus the barn cat? Come by and meet himdaily from 11:00am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A324373",
-      "name": "Ronnie",
-      "listingDescription": "Hi I'm Ronnie (A324373).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/717150046",
-      "imageAlt": "Image_A324373",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A324373",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/717150046",
-          "alt": "Photo of Ronnie"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Ronnie. I am a neutered male, black Domestic Shorthair.",
-        "age": "The shelter staff think I am about 4 years old.",
-        "weight": "I weigh approximately 8.10 lbs.",
-        "moreInfo": "Looking for a gentle companion to keep you company? Meet Ronnie! This sweet boy loves to curl up on a fluffy blanket and watch the world go by. He may be a bit unsure at first, but with time and patience, your bond with him will continue to grow and you will see his personality shine. Ronnie enjoys treats, gentle pets when he is ready, and to watch all the action- even if he isn't the star of the show. Interested in adopting Ronnie? Stop by today 11am-5:30pm to meet him! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
       "id": "A324374",
       "name": "Swish",
       "listingDescription": "Hi I'm Swish (A324374).",
@@ -1006,7 +832,7 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Swish. I am a neutered male, brown tabby Domestic Shorthair.",
         "age": "The shelter staff think I am about 3 years old.",
-        "weight": "I weigh approximately 7.66 lbs.",
+        "weight": "I weigh approximately 7.70 lbs.",
         "moreInfo": "Looking for a friend to be your loyal companion and take things slow with you? Meet Swish. This polite gentleman will meet you with kindness. He likes to take things slowly while he is adjusting and figuring everything out. But when he is comfortable, he is a complete love bug who enjoys being around you. Swish enjoys cozy hides, good sniffs, exploring, and making lasting friendships. Interested in adopting Swish? Stop by today 11am-5:30pm to meet him! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
@@ -1052,7 +878,7 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Hobbes. I am a neutered male, brown tabby Domestic Shorthair.",
         "age": "The shelter staff think I am about 8 years old.",
-        "weight": "I weigh approximately 20.10 lbs.",
+        "weight": "I weigh approximately 19.83 lbs.",
         "moreInfo": "Meet Hobbes, a big, handsome, tiger in disguise. Much like his namesake he's loyal, silly, and not shy about sharing his opinion on things! Hobbes has all the energy of a real tiger, and all the heart of a good friend. Could you be the Calvin to this Hobbes? Stop by to meet him today, 11am-5:30pm! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
@@ -1135,59 +961,9 @@
       "details": {
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Burnadette. I am a spayed female, tortie Domestic Shorthair.",
-        "age": "The shelter staff think I am about 2 years and 2 months old.",
+        "age": "The shelter staff think I am about 2 years and 3 months old.",
         "weight": "I weigh approximately 7.12 lbs.",
         "moreInfo": "It's time to meet your new Barn Panther, your Property Protector, your Mouse Hunter... it's Burnadette! This beautiful lady may mostly be a shadow in the corner of your hayloft, but she is ready to defend your land from any pests that dare wander near. Come learn more about Burnadette the Barn Cat today! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
-        "dataUpdated": "This information was refreshed 0 minutes ago.",
-        "location": "Loudoun County Animal Services",
-        "website": "www.loudoun.gov/animals",
-        "phoneNumber": "(703) 777-0406",
-        "address": "42225 Adoption Drive Leesburg, VA 20175",
-        "extraInformation": "Email Address: animals@loudoun.gov"
-      }
-    },
-    {
-      "id": "A320299",
-      "name": "Frank",
-      "listingDescription": "Hi I'm Frank (A320299).",
-      "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/716597937",
-      "imageAlt": "Image_A320299",
-      "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A320299",
-      "matchable": true,
-      "applicationPending": false,
-      "images": [
-        {
-          "url": "https://24petconnect.com/image/716597937",
-          "alt": "Photo of Frank"
-        },
-        {
-          "url": "https://24petconnect.com/image/718352741",
-          "alt": "Photo of Frank"
-        },
-        {
-          "url": "https://24petconnect.com/image/718352740",
-          "alt": "Photo of Frank"
-        }
-      ],
-      "links": [
-        {
-          "label": "Website",
-          "text": "www.loudoun.gov/animals",
-          "url": "https://www.loudoun.gov/animals"
-        },
-        {
-          "label": "Extra Information",
-          "text": "animals@loudoun.gov",
-          "url": "mailto:animals@loudoun.gov"
-        }
-      ],
-      "details": {
-        "locatedAt": "Loudoun County Animal Services",
-        "description": "My name is Frank. I am a neutered male, black Domestic Shorthair.",
-        "age": "The shelter staff think I am about 9 years old.",
-        "weight": "I weigh approximately 13.14 lbs.",
-        "moreInfo": "Frank is a complex character. To be, well, frank about it, he’s a particular fella who wants the best of both worlds. His dream life? Indoor-outdoor cat. Frank wants to snooze in the sunniest spot on your couch, soak up all your attention, and then, when the mood strikes, head outside to wander through the autumn leaves. He’s happy to hang out with you until he decides he’d rather ignore you for a few days. It’s called balance. Should Frank work on his communication skills? Probably. Is he a red flag? We’re not saying that. Maybe more of a light pink flag. But honestly, Frank is so handsome and charming that you’ll probably fall for him anyway. His purrs, personality and spunky little paws have all of us completely under his spell and we’re pretty sure you’ll be next. Intrigued and interested to meet the fabulous, spunky and one-of-a-kind Frank? Come see him today between 11-5:30! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
         "website": "www.loudoun.gov/animals",
@@ -1201,18 +977,18 @@
       "name": "Regina George",
       "listingDescription": "Hi I'm Regina George (A218657).",
       "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/718352739",
+      "imageUrl": "https://24petconnect.com/image/718352737",
       "imageAlt": "Image_A218657",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A218657",
       "matchable": true,
       "applicationPending": false,
       "images": [
         {
-          "url": "https://24petconnect.com/image/718352739",
+          "url": "https://24petconnect.com/image/718352737",
           "alt": "Photo of Regina George"
         },
         {
-          "url": "https://24petconnect.com/image/718352737",
+          "url": "https://24petconnect.com/image/718352739",
           "alt": "Photo of Regina George"
         },
         {
@@ -1236,7 +1012,7 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Regina George. I am a spayed female, tortie Domestic Mediumhair.",
         "age": "The shelter staff think I am about 7 years old.",
-        "weight": "I weigh approximately 17.50 lbs.",
+        "weight": "I weigh approximately 17.48 lbs.",
         "moreInfo": "Meet Regina George. Yes, that Regina George.. She’s beautiful, dramatic, occasionally stares at you like she’s deciding whether you can sit with her, and somehow always ends up in the comfiest spot in the room. Regina has mastered the art of looking mildly offended while being completely adorable. She enjoys judging birds from the window, demanding attention on her schedule only, and pretending she doesn’t want affection right before climbing up right next to you to curl up. Like her namesake, she has strong opinions, excellent hair, and undeniable star power. Unlike her namesake, however, Regina is actually very sweet once you earn your place in her inner circle. If you’re looking for a cat with personality, confidence, and just the right amount of diva energy, Regina George is ready to take over your home and honestly, you should feel honored to be part of her squad. Interested in meeting her? Stop by! Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
@@ -1251,12 +1027,16 @@
       "name": "Missy",
       "listingDescription": "Hi I'm Missy (A310989).",
       "listingStatus": "",
-      "imageUrl": "https://24petconnect.com/image/717630822",
+      "imageUrl": "https://24petconnect.com/image/719685573",
       "imageAlt": "Image_A310989",
       "sourceUrl": "https://24petconnect.com/lodnadopt/Details/LODN/A310989",
       "matchable": true,
       "applicationPending": false,
       "images": [
+        {
+          "url": "https://24petconnect.com/image/719685573",
+          "alt": "Photo of Missy"
+        },
         {
           "url": "https://24petconnect.com/image/717630822",
           "alt": "Photo of Missy"
@@ -1282,7 +1062,7 @@
         "locatedAt": "Loudoun County Animal Services",
         "description": "My name is Missy. I am a spayed female, white and gray Domestic Shorthair.",
         "age": "The shelter staff think I am about 9 years old.",
-        "weight": "I weigh approximately 9.89 lbs.",
+        "weight": "I weigh approximately 9.80 lbs.",
         "moreInfo": "Missy is a gentle, quiet sweetheart who is looking for a patient family to help her blossom. She can be a little shy when meeting new people or exploring new surroundings, but once she feels safe, her sweet and loving personality begins to shine. Missy enjoys peaceful environments where she can relax, observe the world from a cozy spot, and spend time with people who respect her pace. She isn't one to demand attention, but she appreciates gentle affection and will reward your patience with quiet companionship and trust. Are you viewing my information on a third party site like Petfinder.com? Make sure you stop by www.loudoun.gov/animals to see the most up-to-date information about me! I might already have an adoption pending!",
         "dataUpdated": "This information was refreshed 0 minutes ago.",
         "location": "Loudoun County Animal Services",
